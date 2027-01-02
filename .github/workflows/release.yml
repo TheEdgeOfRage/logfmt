@@ -87,7 +87,7 @@ jobs:
         path: release-artifacts
 
     - name: Create GitHub Release
-      uses: softprops/action-gh-release@v3.0.4
+      uses: softprops/action-gh-release@v3.1.1
       with:
         tag_name: ${{ github.ref_name }}
         name: "Release ${{ github.ref_name }}"
