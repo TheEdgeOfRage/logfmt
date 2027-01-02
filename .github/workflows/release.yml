@@ -37,7 +37,7 @@ jobs:
 
     - name: Compress with UPX (Linux only)
       if: matrix.goos == 'linux'
-      uses: crazy-max/ghaction-upx@v4.0.0
+      uses: crazy-max/ghaction-upx@v4.1.0
       with:
         files: |
           ./logfmt-${{ matrix.goos }}-${{ matrix.goarch }}-${{ github.ref_name }}
